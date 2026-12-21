@@ -2,8 +2,8 @@
 
 A cinematic personal portfolio showcasing my journey in Artificial Intelligence, Machine Learning, Data Science, and Software Development. Built using Next.js, GSAP, Three.js, and CSS Modules with interactive animations and a modern visual experience.
 
-**Portfolio:** [Garvit Dumir](https://your-portfolio-url.vercel.app)  
-**GitHub:** [GarvitDumir](https://github.com/GarvitDumir)  
+**Portfolio:** [Garvit Dumir](https://my-portfolio-d579.vercel.app/)  
+**GitHub:** [GarvitDumir/MY_PORTFOLIO](https://github.com/GarvitDumir/MY_PORTFOLIO)  
 **LinkedIn:** [Garvit Dumir](https://www.linkedin.com/in/garvit-dumir-868160365)
 
 ---
@@ -36,8 +36,8 @@ I'm **Garvit Dumir**, a Computer Science and Engineering undergraduate at **NIT 
 Clone the repository:
 
 ```bash
-git clone https://github.com/GarvitDumir/cinematic-portfolio.git
-cd cinematic-portfolio
+git clone https://github.com/GarvitDumir/MY_PORTFOLIO.git
+cd MY_PORTFOLIO
 ```
 
 Install dependencies:
@@ -117,7 +117,11 @@ Explore more projects on [GitHub](https://github.com/GarvitDumir).
 
 ## Deployment
 
-This portfolio can be deployed using [Vercel](https://vercel.com).
+This portfolio is deployed using [Vercel](https://vercel.com).
+
+**Live Website:** https://my-portfolio-d579.vercel.app/
+
+To deploy your own version:
 
 1. Push your repository to GitHub.
 2. Import the repository into Vercel.
