@@ -1,0 +1,39 @@
+
+{
+  "site": {
+    "tagline": "Garvit Dumir | Portfolio 2026"
+  },
+  "hero": {
+    "taglineHighlight": "intelligence",
+    "freelanceNote": "Open to internships, collaborations & exciting opportunities.",
+    "availableLabel": "Open to opportunities",
+    "pills": [
+      "Machine Learning",
+      "Deep Learning",
+      "Data Science",
+      "DSA"
+    ],
+    "specialistStat": {
+      "value": "AI/ML + CSE",
+      "label": "Focused"
+    }
+  },
+  "interstitial": {
+    "availabilityLabel": "Open to opportunities",
+    "basedInLabel": "Based in India",
+    "statLabels": [
+      "CGPA",
+      "DSA Problems\nSolved",
+      "Competitions\nParticipated"
+    ]
+  },
+  "footer": {
+    "eyebrow": "Open to internships & collaborations",
+    "ctaLines": [
+      "Building intelligent",
+      "solutions through",
+      "technology"
+    ],
+    "ctaAccent": "with purpose."
+  }
+}

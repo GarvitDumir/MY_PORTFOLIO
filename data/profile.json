@@ -1,0 +1,226 @@
+
+{
+  "name": {
+    "first": "Garvit",
+    "last": "Dumir",
+    "full": "Garvit Dumir"
+  },
+  "email": "garvit.dumir1102@gmail.com",
+  "tagline": "AI/ML Enthusiast | Machine Learning | Data Science | CSE",
+  "description": "B.Tech Computer Science and Engineering student at NIT Arunachal Pradesh with a strong interest in Artificial Intelligence, Machine Learning, Data Science, and software development.",
+  "roles": {
+    "short": "AI/ML Developer",
+    "detailed": "Machine Learning · Data Science · Deep Learning · DSA"
+  },
+  "location": {
+    "based": "India",
+    "availability": "for internships"
+  },
+  "available": true,
+  "bio": "I'm Garvit Dumir, a Computer Science and Engineering undergraduate at NIT Arunachal Pradesh with a CGPA of 9.11. My primary interests lie in Artificial Intelligence, Machine Learning, and Data Science. I enjoy exploring datasets, discovering patterns, building predictive models, and applying machine learning to practical problems. I have hands-on experience with Python, NumPy, Pandas, Scikit-learn, data visualization, and machine learning algorithms. I've also worked on NLP-based classification projects and deployed machine learning applications using Streamlit. Alongside AI/ML, I actively practice Data Structures and Algorithms using C++ and have solved 300+ problems across multiple DSA platforms. I also participate in competitive programming, hackathons, and online competitions. I believe in continuous learning, experimenting with new technologies, and building projects that solve meaningful problems.",
+  "stats": [
+    {
+      "value": "9.11",
+      "label": "CGPA"
+    },
+    {
+      "value": "300+",
+      "label": "DSA Problems Solved"
+    },
+    {
+      "value": "5+",
+      "label": "Competitions Participated"
+    }
+  ],
+  "skills": [
+    "Python",
+    "C++",
+    "Machine Learning",
+    "Deep Learning",
+    "Data Science",
+    "NumPy",
+    "Pandas",
+    "Matplotlib",
+    "Seaborn",
+    "Exploratory Data Analysis",
+    "Data Preprocessing",
+    "Feature Engineering",
+    "Linear Regression",
+    "Logistic Regression",
+    "Decision Trees",
+    "Random Forest",
+    "K-Nearest Neighbors",
+    "Naive Bayes",
+    "Support Vector Machines",
+    "K-Means Clustering",
+    "Natural Language Processing",
+    "TF-IDF",
+    "Bag of Words",
+    "Model Evaluation",
+    "Hyperparameter Tuning",
+    "Scikit-learn",
+    "Streamlit",
+    "Jupyter Notebook",
+    "Google Colab",
+    "Data Structures & Algorithms",
+    "Problem Solving",
+    "Competitive Programming",
+    "Git",
+    "GitHub",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "React",
+    "Node.js",
+    "Express.js"
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "role": "Website Infrastructure Maintainer",
+      "company": "National Institute of Technology Arunachal Pradesh",
+      "companyShort": "NIT ARUNACHAL PRADESH",
+      "type": "Student Role",
+      "location": "Arunachal Pradesh, India",
+      "period": "2025",
+      "periodEnd": "Present",
+      "bullets": [
+        "Maintain and manage the institute's official website infrastructure.",
+        "Ensure website reliability, accessibility, and smooth navigation.",
+        "Manage and update academic, administrative, and student-related information.",
+        "Contribute to improving the overall website experience."
+      ],
+      "desc": "Responsible for maintaining the institute's official website infrastructure and ensuring reliable content delivery and accessibility.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Git",
+        "GitHub"
+      ]
+    },
+    {
+      "id": 2,
+      "role": "Software Testing & QA",
+      "company": "Training and Placement Cell",
+      "companyShort": "NIT AP TNP CELL",
+      "type": "Student Role",
+      "location": "Arunachal Pradesh, India",
+      "period": "2025",
+      "periodEnd": "Present",
+      "bullets": [
+        "Performed quality assurance testing on the Training and Placement portal.",
+        "Identified and reported functional bugs and UI inconsistencies.",
+        "Tested application workflows and usability.",
+        "Collaborated with developers to improve application reliability."
+      ],
+      "desc": "Contributed to quality assurance and testing of the institute's Training and Placement portal.",
+      "tech": [
+        "Software Testing",
+        "Quality Assurance",
+        "Bug Reporting",
+        "UI Testing"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "BBC News Classification",
+      "subtitle": "NLP-Based News Category Prediction",
+      "type": "Machine Learning / NLP",
+      "link": "https://github.com/GarvitDumir/bbc-news-classifier",
+      "liveLink": "https://bbc-news-classifier-kb83jqyz9hjrewfnbdecq9.streamlit.app",
+      "image": "/assets/project-bbc-news.png",
+      "tech": [
+        "Python",
+        "Scikit-learn",
+        "NLP",
+        "Bag of Words",
+        "Naive Bayes",
+        "Streamlit"
+      ],
+      "desc": "Developed an NLP-based news classification system that automatically categorizes news articles into five different categories. Implemented text preprocessing, Bag of Words feature extraction, and Multinomial Naive Bayes classification, achieving 96.4% accuracy on the test dataset. Deployed the model using Streamlit."
+    },
+    {
+      "id": 2,
+      "title": "Heart Disease Prediction",
+      "subtitle": "Predictive Machine Learning Application",
+      "type": "Machine Learning",
+      "link": "https://github.com/GarvitDumir/Heart-Disease-Prediction",
+      "liveLink": "",
+      "image": "/assets/project-heart-disease.png",
+      "tech": [
+        "Python",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "KNN",
+        "Streamlit"
+      ],
+      "desc": "Built a machine learning application to predict the likelihood of heart disease using patient-related input features. Implemented data preprocessing, feature scaling, K-Nearest Neighbors classification, and model deployment through an interactive Streamlit interface."
+    },
+    {
+      "id": 3,
+      "title": "IPL Match Analytics",
+      "subtitle": "Exploratory Data Analysis & Cricket Insights",
+      "type": "Data Science",
+      "link": "https://github.com/GarvitDumir/ipl-match-analytics",
+      "liveLink": "",
+      "image": "/assets/project-ipl-analysis.png",
+      "tech": [
+        "Python",
+        "NumPy",
+        "Pandas",
+        "Matplotlib",
+        "Seaborn"
+      ],
+      "desc": "Performed exploratory data analysis on IPL match datasets to uncover team and player performance trends, analyze match statistics, and extract meaningful insights through data cleaning, aggregation, and visualization."
+    },
+    {
+      "id": 4,
+      "title": "PR Review Helper",
+      "subtitle": "AI-Powered GitHub Pull Request Assistant",
+      "type": "AI Tool",
+      "link": "https://github.com/GarvitDumir/pr-review-helper",
+      "liveLink": "",
+      "image": "/assets/project-pr-review-helper.png",
+      "tech": [
+        "React",
+        "Node.js",
+        "Express.js",
+        "GitHub API",
+        "OpenAI API"
+      ],
+      "desc": "Developed an AI-powered GitHub pull request assistant that analyzes code changes, generates summaries, identifies potential issues, and provides improvement suggestions to help developers improve code quality."
+    }
+  ],
+  "achievements": [
+    {
+      "title": "2nd Runner-Up",
+      "description": "Secured 2nd Runner-Up position at the NIT Arunachal Pradesh Hackathon."
+    },
+    {
+      "title": "IIT Guwahati Hackathon",
+      "description": "Participated in the NEST Cluster hackathon and collaborated on an indigenous edge-AI drone platform for precision agriculture."
+    },
+    {
+      "title": "Online Competitions",
+      "description": "Participated in online coding and competitive events, including competitions hosted on Unstop."
+    },
+    {
+      "title": "Competitive Programming",
+      "description": "Solved 300+ Data Structures and Algorithms problems across multiple platforms, including LeetCode and GeeksforGeeks."
+    }
+  ],
+  "socials": [
+    {
+      "label": "GitHub",
+      "href": "https://github.com/GarvitDumir"
+    },
+    {
+      "label": "LinkedIn",
+      "href": "https://www.linkedin.com/in/garvit-dumir-868160365"
+    }
+  ]
+}
